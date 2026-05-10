@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "skflow-transform": {
+      "source": "skill-flow/skflow",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "fb9a72c3073c1e2de1e617b68c217511beff5b9085bccfb688e65e6d372a5588"
+    }
+  }
+}
